@@ -72,7 +72,7 @@ func TestChainConfig_TransitionSettersAboveMaxInt64(t *testing.T) {
 		"SetEIP1153Transition", "SetEIP2200DisableTransition", "SetEIP2315Transition", "SetEIP2537Transition",
 		"SetEIP3651Transition", "SetEIP3855Transition", "SetEIP3860Transition", "SetEIP4399Transition",
 		"SetEIP4788Transition", "SetEIP4844Transition", "SetEIP4895Transition", "SetEIP5656Transition",
-		"SetEIP6049Transition", "SetEIP6780Transition", "SetEIP7516Transition",
+		"SetEIP6049Transition", "SetEIP6780Transition", "SetEIP7516Transition", "SetEIP7939Transition",
 		"SetEthashECIP1010ContinueTransition", "SetEthashECIP1010PauseTransition", "SetEthashECIP1017Transition",
 		"SetEthashECIP1041Transition", "SetEthashECIP1099Transition", "SetVerkleTransition",
 	}; !slices.Equal(skipped, want) {
